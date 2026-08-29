@@ -1,0 +1,14 @@
+# source data (112MB; one file exceeds GitHub's 100MB limit — place manually, see README)
+data/
+# local agent/session state
+.claude/
+# noise
+__pycache__/
+*.pyc
+.DATA
+.DS_Store
+*.log
+# clickhouse local artifacts
+ch_data/
+ch_logs/
+clickhouse
